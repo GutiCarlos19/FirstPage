@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera Pagina desde cero</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+    <input type="checkbox" class="header__checkbox" id="open-menu">
+    <label for="open-menu" class="header__open-nav-button" role="button">=</label>
+    <div class="header__logo-container">
+        <img class="header__logo" src="logo.png" alt="Guti.logo">
+    </div>
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="#">ABOUT ME</a></li>
+            <li class="header__nav-item"><a href="#">PORTAFOLIO</a></li>
+            <li class="header__nav-item"><a href="#">CONTACT</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main class="profile">
+        <div class="profile__wrapper">
+            <div class="profile__img-container">
+                <img src="PerfilPhoto.jpg" class="profile__img" alt="profilephoto">
+            </div>
+            <div class="profile__data-container">
+                <div class="profile-data">
+                    <div class="profile-description">
+                        <h1>¿Quien es Carlos Gutierrez?</h1>
+                        <p>
+                            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia hic earum dicta laboriosam quidem optio, eius beatae excepturi laborum molestias, veritatis quis, ut enim esse nisi quae. Molestias, saepe nobis!
+                        </p>
+                    </div>
+                    <div class="profile__skills-container">
+                        <h2>SKILLS</h2>
+                        <ul>
+
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--30">30%</div>
+                                </div>
+                                <span class="profile__skill-name">HTML</span>
+                            </li>
+
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--20">20%</div>
+                                </div>
+                                <span class="profile__skill-name">CSS</span>
+                            </li>
+
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--5">5%</div>
+                                </div>
+                                <span class="profile__skill-name">JS</span>
+                            </li>
+
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--0">0%</div>
+                                </div>
+                                <span class="profile__skill-name">PYTHON</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section class="portfolio">
+        <h2 class="portfolio__tittle">Portfolio Section</h2>
+        <div class="portfolio__project-container">
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-name">PROJECT</h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-name">PROJECT</h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-name">PROJECT</h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-name">PROJECT</h2>
+            </div>
+        </div>    
+    </section>
+    <section class="form">
+        <h2 class="form__tittle">CONTACT</h2>
+        <form class="form__form">
+            <div class="form__input-container">
+                <label> Nombre:
+                    <input type="text" placeholder="John">
+                </label>
+            </div>
+            <div class="form__input-container">
+                <label> Apellido:
+                    <input type="text" placeholder="Doe">
+                </label>
+            </div>
+            <div class="form__input-container">
+                <label> E-mail:
+                    <input type="email" placeholder="mail@example.com">
+                </label>
+            </div>
+            <div class="form__input-container">
+                <label> Mensaje:
+                    <textarea placeholder="Deja tu mensaje"></textarea>
+                </label>
+            </div>
+            <div class="form__input-container">
+                <input type="submit">
+            </div>
+        </form>
+    </section>
+    <footer>
+        <strong>{Guti.dev}</strong> - Copyright 
+    </footer>
+</body>
+</html>
